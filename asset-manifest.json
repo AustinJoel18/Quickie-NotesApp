@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/AustinJoel18/Quickie-NotesApp/static/css/main.49c7f980.css",
+    "main.js": "/AustinJoel18/Quickie-NotesApp/static/js/main.7e86ff90.js",
+    "index.html": "/AustinJoel18/Quickie-NotesApp/index.html",
+    "main.49c7f980.css.map": "/AustinJoel18/Quickie-NotesApp/static/css/main.49c7f980.css.map",
+    "main.7e86ff90.js.map": "/AustinJoel18/Quickie-NotesApp/static/js/main.7e86ff90.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.49c7f980.css",
+    "static/js/main.7e86ff90.js"
+  ]
+}
